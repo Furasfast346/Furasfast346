@@ -11,6 +11,7 @@
 
 **Мой стек:**
 Python, Django, DRF, FastAPI, PostgreSQL, Docker, Git, Pytest
+
 ![Python](https://img.shields.io/badge/Python-3.11-blue)
 ![Django](https://img.shields.io/badge/Django-4.2-green)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.115-teal)
