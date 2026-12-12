@@ -1,26 +1,14 @@
 # Захар Зайцев
 
-Python Backend-разработчик
+Python-разработчик, Junior+. Год работал над аналитикой для ресторанов: писал API на FastAPI, интегрировал iiko и собирал отчёты с помощью LLM. Здесь лежат мои проекты по бэкенду и прикладной работе с языковыми моделями.
 
-## Опыт
+| Проект | Что посмотреть в коде |
+| --- | --- |
+| [Генератор карточек и SpecBench](https://github.com/Furasfast346/copywriter) | Генерация через Gemini, проверка ответа и одна попытка исправления. Рядом — CLI для оценки извлечения данных, с ручной разметкой и разбором ошибок по полям. |
+| [Deribit Price Tracker](https://github.com/Furasfast346/test_task) | Celery собирает цены BTC и ETH. Сервис сохраняет один опрос биржи одной транзакцией и отдаёт историю через FastAPI. |
+| [Auth](https://github.com/Furasfast346/Auth) | Регистрация, JWT и проверка прав на уровне ролей. Временная SQLite для тестов, отдельный запуск для демоданных. |
+| [NewBuild](https://github.com/Furasfast346/NewBuild) | Каталог новостроек на FastAPI и React. По бюджету и площади подбирает варианты, показывает расчёт цены и ссылку на источник. |
 
-- 1 год коммерческой разработки (стартап, аналитика для ресторанов)
-- Проектировал архитектуру B2B-платформы с нуля
-- Разрабатывал REST API на FastAPI (20+ эндпоинтов) с JWT и ролевой моделью
-- Настраивал фоновые задачи (Celery + Redis), CI/CD и Docker
-- Интегрировал внешние API (iiko, OpenAI) и LLM для генерации отчётов
-- Писал автотесты на pytest (покрытие >70%)
+В работе чаще всего использую Python, FastAPI, Django, PostgreSQL, SQLAlchemy, Celery, Redis, Docker и pytest.
 
-## Стек
-
-Python, FastAPI, Django, DRF, PostgreSQL, SQLAlchemy, Celery, Redis, Docker, Git, pytest, CI/CD
-
-## Проекты
-
-- **Auth** — JWT-аутентификация на FastAPI с ролями, тестами и Docker
-- **PaymentSystem** — платёжный сервис на Django + Stripe с деплоем на Render
-
-## Контакты
-
-- Email: zahar.zaytsev.2007@gmail.com
-- GitHub: github.com/Furasfast346
+Связаться со мной можно по [почте](mailto:zahar.zaytsev.2007@gmail.com).
