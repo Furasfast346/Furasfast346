@@ -1,19 +1,21 @@
 # Захар Зайцев
 
-Python Backend Developer (Junior+) · LLM Engineering
+Python Backend Developer (Junior+) · Applied LLM Engineering
 
-Разрабатываю REST API, интеграции с внешними сервисами и фоновые задачи. В LLM-проектах интересуюсь структурированным выводом, проверкой фактов и оценкой качества ответов.
+Пишу backend на Python: REST API, интеграции, фоновые задачи и работу с базами данных. В LLM-проектах занимаюсь структурированным выводом, проверкой ответов и оценкой качества.
 
-## Проекты
+## Избранные проекты
 
-| Репозиторий | Что в нём |
+| Проект | Что можно посмотреть |
 | --- | --- |
-| [Auth](https://github.com/Furasfast346/Auth) | FastAPI, JWT, роли и разрешения, SQLAlchemy, тесты |
-| [copywriter](https://github.com/Furasfast346/copywriter) | Gemini, генерация структурированного описания товаров, валидация и offline eval |
-| [test_task](https://github.com/Furasfast346/test_task) | Async-клиент Deribit, сбор котировок через Celery, PostgreSQL |
-| [PaymentSystem](https://github.com/Furasfast346/PaymentSystem) | Django и Stripe Checkout, тестирование с mock API |
-| [NewBuild](https://github.com/Furasfast346/NewBuild) | FastAPI + React, каталог недвижимости и подбор по бюджету |
-| [TopAI_scalper](https://github.com/Furasfast346/TopAI_scalper) | Исследование рыночных данных и paper-only симулятор; без реальных ордеров |
+| [copywriter](https://github.com/Furasfast346/copywriter) | FastAPI и Gemini: генерация карточек товаров, пакетный API, частичные ошибки, валидация ответов, offline eval |
+| [Auth](https://github.com/Furasfast346/Auth) | Асинхронный FastAPI, SQLAlchemy, JWT, RBAC и серверный отзыв отдельных сессий |
+| [PaymentSystem](https://github.com/Furasfast346/PaymentSystem) | Django и Stripe: Checkout, подписанные webhooks, журнал событий и дедупликация |
+| [NewBuild](https://github.com/Furasfast346/NewBuild) | FastAPI и React: каталог, источники цен, рекомендации и сравнение объектов по бюджету |
+
+В каждом из этих проектов есть автоматические тесты и GitHub Actions. Это демонстрационные приложения, а не заявления о production-нагрузке.
+
+Отдельно веду [TopAI_scalper](https://github.com/Furasfast346/TopAI_scalper) — исследовательский проект с paper-only симуляцией рыночных стратегий. Подтверждённой прибыльности не заявляю.
 
 ## Стек
 
