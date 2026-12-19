@@ -2,11 +2,11 @@
 
 **Python Backend Developer (Junior+) · Applied LLM Engineering**
 
-I build APIs, integrations and background services in Python. My LLM work focuses on retrieval, structured generation and output evaluation.
+I build Python backend services, data integrations and applied LLM features. My focus is reliable APIs, background processing and retrieval systems with inspectable outputs.
 
 [Email me](mailto:zahar.zaytsev.2007@gmail.com) · Open to backend and applied AI roles
 
-## Selected projects
+## Selected projects — six runnable demos
 
 | Project | What it does | CI |
 | :--- | :--- | :--- |
@@ -21,7 +21,14 @@ I build APIs, integrations and background services in Python. My LLM work focuse
 
 ## Experience
 
-Backend development at a restaurant analytics startup: REST APIs, role-based access, iiko and LLM integrations, report generation and testing.
+**Backend Developer · Margin · Sep 2025–present**
+
+- Built and maintained a B2B restaurant analytics backend in a five-person development team.
+- Designed PostgreSQL schemas for receipt data and reporting, and implemented about 20 FastAPI REST endpoints with JWT and validation.
+- Implemented Celery/Redis background processing, iiko and OpenAI API integrations, and automated tests (over 70% coverage in the project).
+- Worked with SQLAlchemy, Alembic, Docker Compose, pytest, pull requests and automated CI checks.
+
+**Open to remote Python backend and applied LLM engineering roles.**
 
 Разрабатываю backend на Python, интеграции и прикладные LLM-сервисы. Открыт к работе в российских и международных командах.
 
